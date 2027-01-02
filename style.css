@@ -1,9 +1,9 @@
-h1{ border: 2px solid red; background-color: yellow;}
 
-p{ border-bottom: 10px solid red ;
- border-top: 5px dotted greenyellow;
- border-left: 3px solid blue;
- border-right: 2px dashed black;
+h1{ text-shadow: 2px 4px green , -5px -6px blue; }
 
- border-radius: 10px;
+#box1 {
+    width: 100px;
+    height: 100px;
+    background-color: pink;
+    box-shadow: 10px 10px 5px gray;
 }
