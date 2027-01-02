@@ -4,16 +4,41 @@
         <title>pree</title>
     </head>
     <body>
-<table border="1" width="200">
-    <tr>
-        <th width="100">Header 1</th>
-        <th width="100">Header 2</th>
-    </tr>
-    <tr align="center">
-        <td>Cell 1</td>
-        <td>Cell 2</td>
-    </tr>
-</table>
+<form action="index.php" method="post">
+       <label for="username">Usernames:</label>
+       <input type="text" id="username" name="username">
+       <br>
+       <label for="password">Password:</label>
+       <input type="password" id="password" placeholder="Enter your password" name="password">
+       <br>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" name="phone">
+        
+        <label for="bday">Birthday:</label>
+        <input type="date" id="bday" name="bday">
+         <input type="submit" value="Login"> <br>
+         <input type="submit" value="reset"><br>
+
+         <label for ="me" > me:</label>
+         <input type="radio" id="me" name="me" value="me">
+
+         <label for ="you" > you:</label>
+         <input type="radio" id="you" name="me" value="you"><br>
+
+         <label for="cars">Choose a car:</label>
+         <select id="cars" name="cars">
+             <option value="volvo">Volvo</option>
+             <option value="saab">Saab</option>
+             <option value="opel">Opel</option>
+             <option value="audi">Audi</option>
+         </select> <br>
+
+         <textarea></textarea>
+
+
+        
+
+</form>
 
     </body>
 </html> 
