@@ -1,22 +1,32 @@
-.pagination{
-    text-align: center;
+
+.dropdown button{
+    background-color: black;
+    color: palevioletred;
+    padding: 20px;
+    border-radius: 20px;
+    curson:pointer;
 
 }
 
-.pagination a{ 
-     text-decoration: none;
-    padding: 8px 15px;
-    display: inline-block;
-    color:black
+.dropdown a{
+    display: block;
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+   
+    display: block;
+    margin: 10px;
 }
 
-.pagination a.active{
-background-color: greenyellow;
-font-weight: 200;
-border-radius: 10px;
+.dropdown .content{
+ background-color: palevioletred;
+ position: absolute;
+ min-width: 100px;
+ box-shadow: 2px 2px 5px black;
+
 }
 
-.pagination a:hover:not(.active){
-    background-color: burlywood;
+.dropdown:hover .content{
+    display: block;
 }
-
