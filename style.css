@@ -1,32 +1,38 @@
-
-.dropdown button{
-    background-color: black;
-    color: palevioletred;
-    padding: 20px;
-    border-radius: 20px;
-    curson:pointer;
-
+*{
+    box-sizing: border-box;
 }
 
-.dropdown a{
-    display: block;
-    color: black;
-    text-decoration: none;
+body{
+    margin: 0px;
+}
+
+header{
+    background-color: aliceblue;
+    text-align: center;
+    padding: 25px;
+}
+.navbar{
+    background-color: rgb(38, 37, 36);
+    height: 50px;
+}
+aside{
+    width: 20%;
     padding: 10px;
-    border-radius: 10px;
+    float: left;
+}
+section{
+    width: 40%;
+    float: left;
    
-    display: block;
-    margin: 10px;
 }
-
-.dropdown .content{
- background-color: palevioletred;
- position: absolute;
- min-width: 100px;
- box-shadow: 2px 2px 5px black;
-
+article{
+    width: 40%;
+    float: left;
+    
 }
-
-.dropdown:hover .content{
-    display: block;
-}
+footer{
+    background-color: aliceblue;
+    text-align: center;
+    padding: 25px;
+display: block;
+clear:both }
